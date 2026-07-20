@@ -1,0 +1,1022 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow">
+    
+    <!-- Primary SEO Metadata -->
+    <title>Ivory Hnt — Linux Enthusiast & Volunteer Photographer</title>
+    <meta name="title" content="Ivory Hnt — Linux Enthusiast & Volunteer Photographer">
+    <meta name="description" content="Discover the unified digital domain of Ivory Hnt. Exploring the convergence of robust homelab infrastructure (Proxmox, NixOS, Docker) and organic volunteer photography.">
+    <meta name="keywords" content="Ivory Hnt, Linux, Proxmox, NixOS, Docker, Systems Engineering, Volunteer Photography, Homelab Infrastructure, Open Source, Darkroom, Visual Art">
+    <meta name="author" content="Ivory Hnt">
+    <meta name="theme-color" content="#060608">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ivoryhnt.dev/">
+    <meta property="og:title" content="Ivory Hnt — Systems & Volunteer Photography">
+    <meta property="og:description" content="Bridging high-availability homelab orchestration (Proxmox, NixOS, Docker) with the high-fidelity art of volunteer photography.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?q=80&w=1200">
+    <meta property="og:locale" content="en_GB">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://ivoryhnt.dev/">
+    <meta property="twitter:title" content="Ivory Hnt — Systems & Volunteer Photography">
+    <meta property="twitter:description" content="Bridging high-availability homelab orchestration with the high-fidelity art of volunteer photography.">
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?q=80&w=1200">
+
+    <link rel="canonical" href="https://ivoryhnt.dev/">
+    <meta name="color-scheme" content="dark">
+    <meta name="format-detection" content="telephone=no">
+
+    <!-- Core Typography - Serif: Cormorant Garamond, Sans: Inter, Mono: JetBrains Mono -->
+    <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet">
+
+    <!-- Google Analytics Integration -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-J2F06RB2NF" type="text/javascript"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-J2F06RB2NF', { 'anonymize_ip': true });
+    </script>
+
+    <!-- Rich Structured Data for Search Engine Entity Resolution -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://ivoryhnt.dev/#person",
+          "name": "Ivory Hnt",
+          "jobTitle": "Linux Enthusiast & Volunteer Photographer",
+          "url": "https://ivoryhnt.dev",
+          "knowsAbout": [
+            "Linux Systems Architecture", 
+            "Proxmox VE Virtualization", 
+            "NixOS Declarative Configurations", 
+            "Docker Containerization", 
+            "Fine Art Photography",
+            "Volunteer Photography"
+          ],
+          "image": "https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?q=80&w=1200",
+          "sameAs": []
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://ivoryhnt.dev/#website",
+          "url": "https://ivoryhnt.dev",
+          "name": "Ivory Hnt Portfolio",
+          "description": "System-focused digital space highlighting homelab operations and documentary photography collections.",
+          "publisher": {"@id": "https://ivoryhnt.dev/#person"}
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://ivoryhnt.dev/#webpage",
+          "url": "https://ivoryhnt.dev",
+          "name": "Ivory Hnt — Systems & Frames",
+          "isPartOf": {"@id": "https://ivoryhnt.dev/#website"},
+          "about": {"@id": "https://ivoryhnt.dev/#person"}
+        },
+        {
+          "@type": "ImageGallery",
+          "@id": "https://ivoryhnt.dev/#gallery",
+          "name": "Photography Portfolio",
+          "description": "Selected architectural and structural photography by Ivory Hnt.",
+          "publisher": {"@id": "https://ivoryhnt.dev/#person"}
+        },
+        {
+          "@type": "Blog",
+          "@id": "https://ivoryhnt.dev/#blog",
+          "name": "Engineering Archives",
+          "description": "Technical logs covering Proxmox, NixOS, and Docker containerization.",
+          "publisher": {"@id": "https://ivoryhnt.dev/#person"}
+        }
+      ]
+    }
+    </script>
+
+    <style>
+        :root {
+            /* Palette: Deep Studio Minimal (High Contrast, Low Fatigue) */
+            --bg-base: #060608;
+            --bg-surface: #0b0c10;
+            --border-subtle: #16171e;
+            --border-focus: #2d2f3d;
+            
+            /* Typography Paradigm */
+            --text-main: #f1f2f6;
+            --text-muted: #828594;
+            --accent-color: #a4b0be;
+            --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-serif: 'Cormorant Garamond', Georgia, serif;
+            --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+            
+            /* Layout & Spacing scale */
+            --spacing-xs: 0.5rem;
+            --spacing-sm: 1rem;
+            --spacing-md: 2.5rem;
+            --spacing-lg: 5rem;
+            --spacing-xl: 10rem;
+            --layout-max: 1300px;
+            --transition-smooth: 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        /* Ambient subtle grain texture */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0; left: 0; width: 100vw; height: 100vh;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.015'/%3E%3C/svg%3E");
+            pointer-events: none;
+            z-index: 9999;
+        }
+
+        /* Global Resets */
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; background-color: var(--bg-base); }
+        
+        body {
+            color: var(--text-main);
+            font-family: var(--font-sans);
+            font-weight: 300;
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            overflow-x: hidden;
+            background-color: var(--bg-base);
+        }
+
+        img { max-width: 100%; display: block; height: auto; }
+        a { color: inherit; text-decoration: none; }
+
+        .grid-container {
+            max-width: var(--layout-max);
+            margin: 0 auto;
+            padding: 0 var(--spacing-md);
+        }
+
+        .mono-label {
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            color: var(--text-muted);
+        }
+
+        /* Elegant Fade Reveal CSS */
+        .reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity var(--transition-smooth), transform var(--transition-smooth);
+            will-change: opacity, transform;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* HEADER & NAVIGATION ARCHITECTURE */
+        header {
+            padding: 1.5rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            background: rgba(6, 6, 8, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-subtle);
+            z-index: 100;
+            transition: transform 0.4s ease;
+        }
+
+        .header-layout {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo-group {
+            display: flex;
+            align-items: center;
+            gap: 0.85rem;
+            cursor: pointer;
+        }
+
+        .logo {
+            font-size: 1.15rem;
+            font-weight: 400;
+            letter-spacing: -0.01em;
+            position: relative;
+            font-family: var(--font-sans);
+        }
+
+        /* Minimal mechanical moving element */
+        .moving-reticle {
+            width: 22px;
+            height: 22px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0.8;
+            transition: opacity 0.3s ease;
+        }
+
+        .moving-reticle svg {
+            animation: reticleRotate 25s linear infinite;
+            transform-origin: center;
+        }
+
+        @keyframes reticleRotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .logo-group:hover .moving-reticle {
+            opacity: 1;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: var(--spacing-md);
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            transition: color 0.3s ease;
+            font-family: var(--font-mono);
+        }
+
+        .nav-links a:hover { color: var(--text-main); }
+
+        /* Top-Right CTA Button Style */
+        .header-cta-btn {
+            display: inline-block;
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--text-main);
+            border: 1px solid var(--border-focus);
+            padding: 0.55rem 1.1rem;
+            border-radius: 2px;
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+            background: transparent;
+        }
+
+        .header-cta-btn:hover {
+            color: var(--bg-base);
+            background-color: var(--text-main);
+            border-color: var(--text-main);
+        }
+
+        /* Scroll Progress Line */
+        .progress-bar-container {
+            position: absolute;
+            bottom: -1px;
+            left: 0;
+            width: 100%;
+            height: 1px;
+            background: transparent;
+        }
+
+        .progress-bar {
+            height: 100%;
+            width: 0%;
+            background-color: var(--text-muted);
+            opacity: 0.5;
+            transition: width 0.1s ease-out;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            padding: calc(var(--spacing-xl) + 2rem) 0 var(--spacing-lg);
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: var(--spacing-lg);
+            align-items: center;
+        }
+
+        .hero-statement h1 {
+            font-family: var(--font-serif);
+            font-size: clamp(2.2rem, 4.5vw, 3.8rem);
+            font-weight: 300;
+            line-height: 1.15;
+            letter-spacing: -0.01em;
+            margin-bottom: var(--spacing-md);
+            color: var(--text-main);
+        }
+
+        .hero-statement h1 span.italicized {
+            font-style: italic;
+            font-weight: 300;
+        }
+
+        .hero-bio {
+            color: var(--text-muted);
+            font-size: 1.15rem;
+            line-height: 1.7;
+            max-width: 90%;
+        }
+
+        .inline-link {
+            color: var(--text-main);
+            text-decoration: underline;
+            text-underline-offset: 4px;
+            text-decoration-thickness: 1px;
+            transition: color 0.3s ease, text-decoration-color 0.3s ease;
+        }
+
+        .inline-link:hover {
+            color: var(--accent-color);
+            text-decoration-color: var(--accent-color);
+        }
+
+        .hero-meta {
+            display: flex;
+            flex-direction: column;
+            gap: 1.8rem;
+            padding-left: var(--spacing-md);
+            border-left: 1px solid var(--border-subtle);
+        }
+
+        .meta-block {
+            display: flex;
+            flex-direction: column;
+            gap: 0.35rem;
+        }
+
+        .meta-block .meta-value {
+            font-size: 0.95rem;
+            color: var(--text-main);
+        }
+
+        /* Responsive Breakpoints */
+        @media (max-width: 900px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: var(--spacing-md);
+            }
+            .hero-meta {
+                padding-left: 0;
+                border-left: none;
+                border-top: 1px solid var(--border-subtle);
+                padding-top: var(--spacing-md);
+                flex-direction: row;
+                flex-wrap: wrap;
+                gap: var(--spacing-md);
+            }
+            .meta-block {
+                flex: 1 1 200px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; } /* Hide raw list links on tablet/mobile to preserve space */
+            .header-cta-btn {
+                padding: 0.45rem 0.85rem;
+                font-size: 0.65rem;
+            }
+        }
+
+        @media (max-width: 520px) {
+            .header-cta-btn {
+                padding: 0.4rem 0.75rem;
+                font-size: 0.6rem;
+                letter-spacing: 0.05em;
+            }
+            .logo-group {
+                gap: 0.5rem;
+            }
+            .logo {
+                font-size: 1rem;
+            }
+        }
+
+        /* GALLERY PORTFOLIO GRID */
+        .section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            padding: var(--spacing-md) 0;
+            border-bottom: 1px solid var(--border-subtle);
+            margin-bottom: var(--spacing-md);
+        }
+
+        .section-header h2 {
+            font-family: var(--font-serif);
+            font-size: 2.2rem;
+            font-weight: 300;
+            font-style: italic;
+            letter-spacing: -0.01em;
+        }
+
+        .portfolio { padding: var(--spacing-lg) 0; }
+
+        .photo-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: var(--spacing-md);
+        }
+
+        @media (max-width: 768px) {
+            .photo-grid { grid-template-columns: 1fr; }
+        }
+
+        /* Photo Cards & Custom Focal Crosshair overlay */
+        .photo-card {
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-sm);
+            cursor: zoom-in;
+            position: relative;
+        }
+
+        .photo-frame {
+            background: var(--bg-surface);
+            aspect-ratio: 4/3;
+            overflow: hidden;
+            border: 1px solid var(--border-subtle);
+            position: relative;
+        }
+
+        /* Hides native cursor, revealing only the custom viewport viewfinder */
+        .photo-frame:hover {
+            cursor: none;
+        }
+
+        .photo-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform var(--transition-smooth);
+            will-change: transform;
+        }
+
+        /* 1. Darkroom Shutter Reveal Animation */
+        .photo-frame::after {
+            content: '';
+            position: absolute;
+            inset: -1px;
+            background: var(--bg-base);
+            z-index: 2;
+            transition: transform 1.2s cubic-bezier(0.77, 0, 0.175, 1);
+            transform-origin: bottom;
+            pointer-events: none;
+        }
+
+        .photo-card.active .photo-frame::after {
+            transform: scaleY(0);
+        }
+
+        .photo-card:hover .photo-frame img {
+            transform: scale(1.03);
+        }
+
+        /* Custom Interactive Viewfinder Crosshair */
+        .viewfinder-crosshair {
+            position: absolute;
+            width: 32px;
+            height: 32px;
+            pointer-events: none;
+            opacity: 0;
+            transform: translate(-50%, -50%);
+            transition: opacity 0.25s ease;
+            z-index: 10;
+        }
+
+        .photo-card:hover .viewfinder-crosshair {
+            opacity: 0.65;
+        }
+
+        .viewfinder-crosshair::before,
+        .viewfinder-crosshair::after {
+            content: '';
+            position: absolute;
+            background-color: var(--text-main);
+        }
+
+        /* Vertical line */
+        .viewfinder-crosshair::before {
+            top: 0; left: 15px; width: 2px; height: 32px;
+        }
+        /* Horizontal line */
+        .viewfinder-crosshair::after {
+            top: 15px; left: 0; width: 32px; height: 2px;
+        }
+
+        /* Center circle of viewfinder indicator */
+        .viewfinder-dot {
+            position: absolute;
+            top: 12px; left: 12px; width: 8px; height: 8px;
+            border: 1.5px solid var(--text-main);
+            border-radius: 50%;
+        }
+
+        .photo-caption {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            padding-top: 0.25rem;
+        }
+
+        .photo-title {
+            font-family: var(--font-serif);
+            font-size: 1.3rem;
+            font-weight: 300;
+        }
+
+        /* ACTION BUTTON (Elite, Structured Design) */
+        .action-container {
+            margin-top: var(--spacing-lg);
+            display: flex;
+            justify-content: center;
+        }
+
+        /* 2. Magnetic Button Infrastructure */
+        .btn-outline {
+            display: inline-block;
+            padding: 0.9rem 2.5rem;
+            border: 1px solid var(--border-focus);
+            font-family: var(--font-mono);
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--text-main);
+            transition: background 0.4s, color 0.4s, border-color 0.4s, transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+            background: transparent;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+            will-change: transform;
+        }
+
+        .btn-outline.magnetic-active {
+            transition: background 0.4s, color 0.4s, border-color 0.4s;
+        }
+
+        .btn-text {
+            display: inline-block;
+            pointer-events: none;
+            transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+            will-change: transform;
+        }
+
+        .btn-outline::before {
+            content: '';
+            position: absolute;
+            top: 0; left: -100%; width: 100%; height: 100%;
+            background: var(--text-main);
+            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+            z-index: -1;
+        }
+
+        .btn-outline:hover {
+            color: var(--bg-base);
+            border-color: var(--text-main);
+        }
+
+        .btn-outline:hover::before {
+            transform: translateX(100%);
+        }
+
+        /* JOURNAL LOG ENTRIES */
+        .journal {
+            padding: var(--spacing-lg) 0;
+            border-top: 1px solid var(--border-subtle);
+        }
+
+        .log-entry {
+            display: grid;
+            grid-template-columns: 180px 1fr auto;
+            gap: var(--spacing-md);
+            padding: var(--spacing-md) 0;
+            border-bottom: 1px solid var(--border-subtle);
+            transition: padding-left 0.4s ease, border-color 0.4s ease;
+            position: relative;
+        }
+
+        .log-entry:hover {
+            padding-left: 1rem;
+            border-bottom-color: var(--border-focus);
+        }
+
+        .log-date {
+            color: var(--text-muted);
+            font-family: var(--font-mono);
+        }
+        
+        .log-title {
+            font-family: var(--font-serif);
+            font-size: 1.5rem;
+            font-weight: 300;
+            letter-spacing: -0.01em;
+            color: var(--text-main);
+            transition: color 0.3s ease;
+        }
+
+        .log-title:hover {
+            color: var(--accent-color);
+        }
+
+        @media (max-width: 800px) {
+            .log-entry {
+                grid-template-columns: 1fr;
+                gap: var(--spacing-xs);
+            }
+            .log-date { font-size: 0.75rem; margin-bottom: 0.25rem; }
+            .log-entry:hover { padding-left: 0; }
+        }
+
+        /* LIGHTBOX SYSTEM */
+        .lightbox {
+            position: fixed;
+            inset: 0;
+            background: rgba(4, 4, 6, 0.98);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            z-index: 10000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.4s ease;
+            cursor: zoom-out;
+        }
+
+        .lightbox.active {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .lightbox img {
+            max-width: 85vw;
+            max-height: 85vh;
+            object-fit: contain;
+            transform: scale(0.97);
+            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .lightbox.active img {
+            transform: scale(1);
+        }
+
+        /* FOOTER */
+        footer {
+            padding: var(--spacing-lg) 0 var(--spacing-md);
+            border-top: 1px solid var(--border-subtle);
+            margin-top: var(--spacing-xl);
+            color: var(--text-muted);
+        }
+
+        .footer-layout {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        @media (max-width: 600px) {
+            .footer-layout {
+                flex-direction: column;
+                gap: var(--spacing-sm);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- PRIMARY ARCHITECTURE HEADER -->
+    <header id="navbar">
+        <div class="grid-container header-layout">
+            <div class="logo-group" onclick="window.scrollTo({top:0, behavior:'smooth'})" aria-label="Ivory Hnt Home">
+                <!-- Mechanical spinning system design mark -->
+                <div class="moving-reticle" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                        <circle cx="12" cy="12" r="10" stroke="var(--text-muted)" stroke-width="0.75" stroke-dasharray="2 3"/>
+                        <circle cx="12" cy="12" r="3.5" stroke="var(--text-main)" stroke-width="0.75"/>
+                        <line x1="12" y1="0" x2="12" y2="24" stroke="var(--border-subtle)" stroke-width="0.5"/>
+                        <line x1="0" y1="12" x2="24" y2="12" stroke="var(--border-subtle)" stroke-width="0.5"/>
+                    </svg>
+                </div>
+                <span class="logo">Ivory Hnt</span>
+            </div>
+            
+            <nav aria-label="Main Navigation">
+                <ul class="nav-links">
+                    <li><a href="#work">/work</a></li>
+                    <li><a href="#journal">/engineering</a></li>
+                    <li><a href="#profile">/profile</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-cta">
+                <a href="#work" class="header-cta-btn">View my photography portfolio</a>
+            </div>
+        </div>
+        <!-- Scroll percentage visual timeline -->
+        <div class="progress-bar-container" aria-hidden="true">
+            <div class="progress-bar" id="reading-progress"></div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="profile">
+            <div class="grid-container hero-grid reveal">
+                <div class="hero-statement">
+                    <h1>Hi I'm Ivory Hnt, a <span class="italicized">photographer</span> and <span class="italicized">Linux enthusiast</span> based in the UK.</h1>
+                    <p class="hero-bio">Want to see more? Have a look at my <a href="#work" class="inline-link">photography portfolio</a>!</p>
+                </div>
+                <div class="hero-meta">
+                    <div class="meta-block">
+                        <span class="mono-label">Systems Base</span>
+                        <span class="meta-value">United Kingdom</span>
+                    </div>
+                    
+                    <div class="meta-block">
+                        <span class="mono-label">Infrastructure Core</span>
+                        <span class="meta-value">Proxmox / NixOS / Docker</span>
+                    </div>
+
+                    <div class="meta-block">
+                        <span class="mono-label">Current Pipeline</span>
+                        <span class="meta-value">Orchestrations & High-Contrast Raw Sets</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SELECTED PHOTOGRAPHY PORTFOLIO -->
+        <section class="portfolio" id="work">
+            <div class="grid-container">
+                <header class="section-header reveal">
+                    <h2>Frames</h2>
+                    <span class="mono-label">Selected Collections</span>
+                </header>
+
+                <div class="photo-grid">
+                    <!-- Photo Card 1 -->
+                    <article class="photo-card reveal" aria-label="Selected Frame: Structural Alignment">
+                        <div class="photo-frame">
+                            <!-- Viewfinder Crosshairs inside card -->
+                            <div class="viewfinder-crosshair" aria-hidden="true">
+                                <div class="viewfinder-dot"></div>
+                            </div>
+                            <img src="https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?q=80&w=1200" alt="Architectural structural study in rich dark contrast, highlighting concrete lines" width="600" height="450" loading="lazy" decoding="async">
+                        </div>
+                        <div class="photo-caption">
+                            <span class="photo-title">Structural Alignment</span>
+                            <span class="mono-label">Urban Matrix</span>
+                        </div>
+                    </article>
+
+                    <!-- Photo Card 2 -->
+                    <article class="photo-card reveal" style="transition-delay: 0.1s;" aria-label="Selected Frame: Surface Tension">
+                        <div class="photo-frame">
+                            <div class="viewfinder-crosshair" aria-hidden="true">
+                                <div class="viewfinder-dot"></div>
+                            </div>
+                            <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?q=80&w=1200" alt="Urban window reflection on wet textured dark surfaces during twilight" width="600" height="450" loading="lazy" decoding="async">
+                        </div>
+                        <div class="photo-caption">
+                            <span class="photo-title">Surface Tension</span>
+                            <span class="mono-label">Reflection Log</span>
+                        </div>
+                    </article>
+                    
+                    <!-- Photo Card 3 -->
+                    <article class="photo-card reveal" aria-label="Selected Frame: Concrete Matrix">
+                        <div class="photo-frame">
+                            <div class="viewfinder-crosshair" aria-hidden="true">
+                                <div class="viewfinder-dot"></div>
+                            </div>
+                            <img src="https://images.unsplash.com/photo-1498084393753-b411b2d26b34?q=80&w=1200" alt="Abstract geometric patterns and dark concrete casting shadow structures" width="600" height="450" loading="lazy" decoding="async">
+                        </div>
+                        <div class="photo-caption">
+                            <span class="photo-title">Concrete Matrix</span>
+                            <span class="mono-label">Brutalism Shadow</span>
+                        </div>
+                    </article>
+
+                    <!-- Photo Card 4 -->
+                    <article class="photo-card reveal" style="transition-delay: 0.1s;" aria-label="Selected Frame: Negative Space">
+                        <div class="photo-frame">
+                            <div class="viewfinder-crosshair" aria-hidden="true">
+                                <div class="viewfinder-dot"></div>
+                            </div>
+                            <img src="https://images.unsplash.com/photo-1481277542470-605612bd2d61?q=80&w=1200" alt="Minimalist interior architectural frame exploring pure shadows and geometry" width="600" height="450" loading="lazy" decoding="async">
+                        </div>
+                        <div class="photo-caption">
+                            <span class="photo-title">Negative Space</span>
+                            <span class="mono-label">Interior Study</span>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="action-container reveal">
+                    <a href="#work" class="btn-outline" id="magnetic-btn">
+                        <span class="btn-text">View more photography</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ENGINEERING ARCHIVES -->
+        <section class="journal" id="journal">
+            <div class="grid-container">
+                <header class="section-header reveal">
+                    <h2>Ivory Hnt</h2>
+                </header>
+
+                <div class="log-list">
+                    <article class="log-entry reveal" aria-label="Engineering entry: Declarative Environments: Migrating Homelab Services to NixOS">
+                        <span class="log-date">2026.07.12</span>
+                        <h3 class="log-title"><a href="#">Declarative Environments: Migrating Homelab Services to NixOS</a></h3>
+                        <span class="mono-label">NixOS</span>
+                    </article>
+
+                    <article class="log-entry reveal" aria-label="Engineering entry: Optimizing Proxmox Backup Server for Remote Offsite Synchronization">
+                        <span class="log-date">2026.05.28</span>
+                        <h3 class="log-title"><a href="#">Optimizing Proxmox Backup Server for Remote Offsite Synchronization</a></h3>
+                        <span class="mono-label">Proxmox</span>
+                    </article>
+
+                    <article class="log-entry reveal" aria-label="Engineering entry: Containerized Media Workflows: Docker Networks & Storage Bindings">
+                        <span class="log-date">2026.03.14</span>
+                        <h3 class="log-title"><a href="#">Containerized Media Workflows: Docker Networks & Storage Bindings</a></h3>
+                        <span class="mono-label">Docker</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER ARCHITECTURE -->
+    <footer>
+        <div class="grid-container footer-layout reveal">
+            <span class="mono-label">&copy; 2026 Ivory Hnt // Released under GPLv3</span>
+            <span class="mono-label">GPG Keys: 0x9F4E7A2B</span>
+        </div>
+    </footer>
+
+    <!-- Image Enlargement Lightbox system -->
+    <div class="lightbox" id="image-lightbox" aria-hidden="true" role="dialog">
+        <img src="" alt="Enlarged gallery view" id="lightbox-img">
+    </div>
+
+    <!-- SCRIPT INFRASTRUCTURE -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            
+            // --- 1. SYSTEM SCROLL REVEAL UTILITY ---
+            const revealElements = document.querySelectorAll('.reveal');
+            
+            const revealObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                    }
+                });
+            }, {
+                threshold: 0.05,
+                rootMargin: "0px 0px -40px 0px"
+            });
+
+            revealElements.forEach(el => revealObserver.observe(el));
+
+            // --- 2. LIGHTBOX INTERACTIVITY ---
+            const lightbox = document.getElementById('image-lightbox');
+            const lightboxImg = document.getElementById('lightbox-img');
+            const photoCards = document.querySelectorAll('.photo-card');
+
+            photoCards.forEach(card => {
+                card.addEventListener('click', (e) => {
+                    e.preventDefault(); 
+                    const img = card.querySelector('.photo-frame img');
+                    if (img) {
+                        lightboxImg.src = img.src;
+                        lightboxImg.alt = img.alt;
+                        lightbox.classList.add('active');
+                        lightbox.setAttribute('aria-hidden', 'false');
+                        document.body.style.overflow = 'hidden'; 
+                    }
+                });
+            });
+
+            lightbox.addEventListener('click', () => {
+                lightbox.classList.remove('active');
+                lightbox.setAttribute('aria-hidden', 'true');
+                document.body.style.overflow = ''; 
+                setTimeout(() => {
+                    if(!lightbox.classList.contains('active')){
+                        lightboxImg.src = '';
+                    }
+                }, 400);
+            });
+
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && lightbox.classList.contains('active')) {
+                    lightbox.click();
+                }
+            });
+
+            // --- 3. DYNAMIC SCROLL TIMELINE ---
+            const progressBar = document.getElementById('reading-progress');
+            
+            window.addEventListener('scroll', () => {
+                const scrollTop = window.scrollY;
+                const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+                const scrollPercent = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+                
+                progressBar.style.width = `${scrollPercent}%`;
+            });
+
+            // --- 4. VIEWFINDER COORDINATES TRACKER ---
+            photoCards.forEach(card => {
+                const crosshair = card.querySelector('.viewfinder-crosshair');
+                const frame = card.querySelector('.photo-frame');
+
+                frame.addEventListener('mousemove', (e) => {
+                    const rect = frame.getBoundingClientRect();
+                    const x = e.clientX - rect.left;
+                    const y = e.clientY - rect.top;
+                    
+                    crosshair.style.left = `${x}px`;
+                    crosshair.style.top = `${y}px`;
+                });
+            });
+
+            // --- 5. ELEGANT HEADER SLIDE ON SCROLL ---
+            let lastScroll = 0;
+            const navbar = document.getElementById('navbar');
+            
+            window.addEventListener('scroll', () => {
+                const currentScroll = window.pageYOffset;
+                if (currentScroll > 120 && currentScroll > lastScroll) {
+                    navbar.style.transform = 'translateY(-100%)';
+                } else {
+                    navbar.style.transform = 'translateY(0)';
+                }
+                lastScroll = currentScroll;
+            });
+            
+            // --- 6. SCROLL PARALLAX ---
+            const heroStatement = document.querySelector('.hero-statement');
+
+            window.addEventListener('scroll', () => {
+                const scrolled = window.pageYOffset;
+                // Gently float the hero text upward to create editorial depth
+                if (scrolled < window.innerHeight) {
+                    heroStatement.style.transform = `translateY(${scrolled * 0.35}px)`;
+                }
+            });
+
+            // --- 7. MAGNETIC ACTION BUTTON PHYSICS ---
+            const magneticBtn = document.getElementById('magnetic-btn');
+            const btnText = magneticBtn.querySelector('.btn-text');
+
+            if(magneticBtn) {
+                magneticBtn.addEventListener('mouseenter', () => {
+                    magneticBtn.classList.add('magnetic-active');
+                    btnText.style.transition = 'none';
+                });
+
+                magneticBtn.addEventListener('mousemove', (e) => {
+                    const rect = magneticBtn.getBoundingClientRect();
+                    // Calculate distance from center of button
+                    const x = (e.clientX - rect.left - rect.width / 2) * 0.3;
+                    const y = (e.clientY - rect.top - rect.height / 2) * 0.3;
+                    
+                    // Pull button background and text at different rates for parallax
+                    magneticBtn.style.transform = `translate(${x}px, ${y}px)`;
+                    btnText.style.transform = `translate(${x * 0.4}px, ${y * 0.4}px)`;
+                });
+
+                magneticBtn.addEventListener('mouseleave', () => {
+                    magneticBtn.classList.remove('magnetic-active');
+                    magneticBtn.style.transform = `translate(0px, 0px)`;
+                    
+                    // Restore spring transitions for the snap back
+                    btnText.style.transition = 'transform 0.6s cubic-bezier(0.16, 1, 0.3, 1)';
+                    btnText.style.transform = `translate(0px, 0px)`;
+                });
+            }
+        });
+    </script>
+</body>
+</html>
